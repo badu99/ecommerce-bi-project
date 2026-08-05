@@ -1,0 +1,11 @@
+# Data files (large / re-derivable from Kaggle source + etl.py)
+*.csv
+*.db
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+
+# Power BI temp/lock files
+*.pbix.lock
+~$*.pbix
